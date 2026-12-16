@@ -5,10 +5,8 @@
     <test name="Recipes API Tests">
 
         <classes>
-            <class name="Test.RecipesTest"/>
-            <class name="Test.RecipesNegativeTest"/>
+            <class name="Test.apiTest"/>
         </classes>
 
     </test>
-
 </suite>
